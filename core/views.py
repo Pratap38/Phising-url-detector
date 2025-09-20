@@ -9,8 +9,8 @@ import requests
 
 
 # ✅ Google Custom Search API Configuration
-GOOGLE_API_KEY = 'AIzaSyDQbdtSWqvWgR0lwINInRGeo_0BQT8DEZM'
-SEARCH_ENGINE_ID = '00e77d941442c4cc1'
+GOOGLE_API_KEY = 'your key'
+SEARCH_ENGINE_ID = 'your searche engine key'
 
 # ✅ Load the trained model
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
